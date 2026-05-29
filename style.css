@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    transition:0.3s;
+}
+
+.container{
+    width:95%;
+    margin:auto;
+    padding:20px;
+}
+
+/* HEADER */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.header h1{
+    font-size:28px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#222;
+    color:white;
+    font-size:14px;
+}
+
+/* FILTER */
+
+.filter-section{
+    margin-bottom:20px;
+}
+
+select{
+    padding:8px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.card{
+    background:white;
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:24px;
+    color:blue;
+    font-weight:bold;
+}
+
+/* CHARTS */
+
+.charts{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.chart-box{
+    background:white;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    height:350px;
+}
+
+.chart-box canvas{
+    width:100% !important;
+    height:100% !important;
+}
+
+/* DARK MODE */
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .card,
+.dark .chart-box{
+    background:#1f1f1f;
+}
+
+.dark button{
+    background:white;
+    color:black;
+}
